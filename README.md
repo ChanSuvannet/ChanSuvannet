@@ -53,5 +53,5 @@ Tech Videos  •  Technical Storytelling  •  Knowledge Sharing
 ## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/ChanSuvannet?tab=overview">View my GitHub profile and contribution calendar</a>
+  <img src="./assets/github-contribution-activity.svg" alt="Chan Suvannet's GitHub contribution activity snapshot" />
 </p>
