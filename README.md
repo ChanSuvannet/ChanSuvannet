@@ -49,9 +49,3 @@ Tech Videos  •  Technical Storytelling  •  Knowledge Sharing
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ChanSuvannet/ChanSuvannet/main/assets/github-contribution-activity.svg" alt="Chan Suvannet's GitHub contribution activity snapshot" />
-</p>
