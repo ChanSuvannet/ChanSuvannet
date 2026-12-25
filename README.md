@@ -53,9 +53,5 @@ Tech Videos  •  Technical Storytelling  •  Knowledge Sharing
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ChanSuvannet&theme=tokyo-night&hide_border=true&area=true" alt="Chan Suvannet's GitHub contribution activity" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ChanSuvannet?tab=overview">View my GitHub profile and contributions</a>
+  <a href="https://github.com/ChanSuvannet?tab=overview">View my GitHub profile and contribution calendar</a>
 </p>
