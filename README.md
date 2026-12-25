@@ -1,8 +1,8 @@
 # Chan Suvannet
 
-**AI Engineer & Software Developer** · Phnom Penh, Cambodia
+**AI & Software Engineer** · Phnom Penh, Cambodia
 
-I design and build intelligent software systems that turn ideas into useful, reliable products. My work focuses on AI-powered applications, modern backend architecture, and thoughtful developer experiences.
+I build practical AI systems and software products, explore emerging technology, and share what I learn through technical videos and research.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://chan-suvannet-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chan-suvannet-63865224a/)
@@ -10,17 +10,20 @@ I design and build intelligent software systems that turn ideas into useful, rel
 
 ## About
 
-- Building AI-assisted and intelligent software products
-- Exploring practical applications of machine learning and generative AI
-- Designing scalable APIs and robust backend systems
-- Learning fast, shipping thoughtfully, and improving continuously
+- Building AI-powered applications and intelligent software products
+- Passionate about technology research and practical experimentation
+- Designing scalable APIs and reliable backend systems
+- Creating videos that explain technology, AI, and software engineering
+- Learning fast, building thoughtfully, and sharing knowledge openly
 
 ## AI & Engineering Focus
 
 ```text
-AI Applications  •  LLM Integration  •  Prompt Engineering
+AI Applications  •  LLM Integration  •  Generative AI
+Machine Learning  •  Research & Experimentation  •  Prompt Engineering
 Python  •  Data & Automation  •  API Development
 Modern Web  •  Backend Systems  •  Cloud & DevOps
+Tech Videos  •  Technical Storytelling  •  Knowledge Sharing
 ```
 
 ## Technology
