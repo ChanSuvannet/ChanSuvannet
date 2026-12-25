@@ -53,5 +53,5 @@ Tech Videos  •  Technical Storytelling  •  Knowledge Sharing
 ## GitHub Activity
 
 <p align="center">
-  <img src="./assets/github-contribution-activity.svg" alt="Chan Suvannet's GitHub contribution activity snapshot" />
+  <img src="https://raw.githubusercontent.com/ChanSuvannet/ChanSuvannet/main/assets/github-contribution-activity.svg" alt="Chan Suvannet's GitHub contribution activity snapshot" />
 </p>
